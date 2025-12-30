@@ -1,0 +1,42 @@
+.home {
+  height: 300px;
+  background-size: #0A6EBD;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  
+}
+
+.overlay {
+  background: rgba(0, 0, 0,0);
+  padding: 40px;
+  text-align: center;
+  color:whitesmoke;
+  border-radius: 10px;
+}
+
+.overlay h1 {
+  font-size: 3rem;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+  margin: 10px 0 20px;
+}
+
+.overlay button {
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color:white;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.overlay button:hover {
+  background-color: #0b5ed7;
+}
